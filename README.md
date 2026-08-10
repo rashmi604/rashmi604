@@ -1,4 +1,4 @@
-# Hi there, I'm Rashmi Rajput 👋
+[# Hi there, I'm Rashmi Rajput 👋
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Software+Engineer;Competitive+Programmer;Full+Stack+Web+Developer;Always+Learning+New+Things!" />
@@ -88,3 +88,4 @@
 ### ⭐ Thanks for visiting my profile!
 
 *"Code. Learn. Build. Repeat."*
+](https://leetcode.com/u/rashmi604/)

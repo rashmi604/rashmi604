@@ -143,19 +143,19 @@ dream       : Get placed in a reputed tech company
 
 ## 🚀 Featured Projects
 
-### 🛒 Amazon Clone
+### 🏥 Medi Mitra
 
-A frontend web project inspired by Amazon, built to strengthen my skills in responsive UI development and modern web technologies.
+A modern healthcare web application designed to simplify medical assistance, patient support, and healthcare accessibility with an interactive user interface.
 
-**Tech:** HTML • CSS • JavaScript
+**Tech:** TypeScript • React • Vite • HTML • CSS
 
 ---
 
-### ▶️ YouTube Project
+### 💰 FinPulse — Personal Expense Tracker
 
-A YouTube-inspired web project focused on frontend development, responsive layouts and interactive user interfaces.
+An end-to-end data analytics and interactive dashboard project built to track daily cash inflows, monitor category-level budget limits, and visualize spending trends.
 
-**Tech:** HTML • CSS • JavaScript • React
+**Tech:** Python • Pandas • Oracle SQL & PL/SQL • Power BI • JavaScript • HTML • CSS
 
 ---
 
